@@ -1,0 +1,16 @@
+{
+  "build": "uf3k-eebd3c",
+  "stack": [
+    "bash",
+    "typescript",
+    "csharp",
+    "java"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 929,
+  "rev": "xuhf-9334"
+}
